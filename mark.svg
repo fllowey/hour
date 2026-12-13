@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+<title>Муж на час</title>
+<defs>
+<linearGradient id="l" gradientUnits="userSpaceOnUse" x1="20" y1="31" x2="49" y2="39">
+<stop stop-color="#b1a7ce"/><stop offset=".2" stop-color="#fff"/><stop offset=".51" stop-color="#f8f6ff"/><stop offset=".76" stop-color="#beb7db"/><stop offset="1" stop-color="#fff"/>
+</linearGradient>
+<linearGradient id="v" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#e6d6ff"/><stop offset=".22" stop-color="#c59aff"/><stop offset=".63" stop-color="#9351ff"/><stop offset="1" stop-color="#5a19db"/></linearGradient>
+<linearGradient id="r" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#6220e7"/><stop offset=".56" stop-color="#ad71ff"/><stop offset="1" stop-color="#eedfff"/></linearGradient>
+</defs>
+<path fill="url(#v)" d="M3 50V24Q3 21 6 19L29 3Q32 1 35 3L61 21 54 26 32 11 11 26V44Z"/>
+<path fill="url(#r)" d="M22 60L30 52H53V34L61 28V54Q61 60 55 60Z"/>
+<g transform="rotate(45 35 35)">
+<path fill="url(#l)" fill-rule="evenodd" d="M27.4 24.7Q28.6 23.8 28.6 25.3V34.7L35 38.6 41.4 34.7V25.3Q41.4 23.8 42.6 24.7C51 31.2 49.5 41.8 42 46.3Q39.1 48 39.1 51L40.2 65.3A5.25 5.25 0 1 1 29.8 65.3L30.9 51Q30.9 48 28 46.3C20.5 41.8 19 31.2 27.4 24.7ZM35 63.5 32.8 64.8V67.2L35 68.5 37.2 67.2V64.8Z"/>
+<path stroke="#756593" opacity=".65" stroke-width="2.1" stroke-linecap="round" d="M35 48V60"/>
+<path stroke="#fff" stroke-linecap="round" d="M27.6 26.4V35.3L34.9 39.8 42.4 35.3V26.4"/>
+</g>
+<path d="M32 11L54 26 61 21 35 3Q33 1.6 32 2L25 6Z" fill="url(#v)"/>
+</svg>
