@@ -1,16 +1,20 @@
 @font-face {
   font-family: Manrope;
+  font-display: swap;
   src: url(./manrope-cyrillic-wght-normal.woff2);
   unicode-range: U+0400-052F, U+20BD;
   font-weight: 200 800;
 }
 @font-face {
   font-family: Manrope;
+  font-display: swap;
   src: url(./manrope-latin-wght-normal.woff2);
   unicode-range: U+0000-03FF, U+2000-206F;
   font-weight: 200 800;
 }
 :root {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
   --bg: #09080e;
   --card: #171321;
   --primary: #7c3aed;
@@ -1039,7 +1043,8 @@ body:not(.admin) {
   user-select: none;
   -webkit-touch-callout: none;
 }
-body:not(.admin) :is(input,textarea,select,[contenteditable="true"],a[href^="tel:"]) {
+body:not(.admin)
+  :is(input, textarea, select, [contenteditable="true"], a[href^="tel:"]) {
   -webkit-user-select: text;
   user-select: text;
   -webkit-touch-callout: default;
@@ -1047,5 +1052,100 @@ body:not(.admin) :is(input,textarea,select,[contenteditable="true"],a[href^="tel
 body:not(.admin) img {
   -webkit-user-drag: none;
 }
+@media (max-width: 740px) {
+  .copy h1 {
+    font-size: clamp(43px, 14.4vw, 74px);
+    line-height: 1.07;
+    letter-spacing: -0.04em;
+    margin: 19px 0 16px;
+  }
+  .copy p,
+  .about p {
+    font-size: 16px;
+    line-height: 1.55;
+    font-weight: 500;
+    color: #d0ccdd;
+    text-wrap: pretty;
+  }
+  .meta,
+  .perks {
+    font-size: clamp(13px, 3.55vw, 15px);
+    font-weight: 600;
+    line-height: 1.45;
+    gap: 8px 14px;
+  }
+  .master {
+    font-size: 16px;
+    line-height: 1.4;
+  }
+  .brand {
+    font-size: 21px;
+    letter-spacing: -0.035em;
+  }
+  .actions > *,
+  .mobile > * {
+    font-size: clamp(14px, 3.85vw, 16px);
+    font-weight: 750;
+    line-height: 1.25;
+    letter-spacing: -0.015em;
+    min-height: 50px;
+  }
+  .actions > * {
+    flex: 1 1 0;
+  }
+  .mobile > * {
+    min-height: 46px;
+  }
+  .service h3 {
+    font-size: clamp(21px, 5.7vw, 25px);
+    line-height: 1.2;
+  }
+  .service p,
+  .order .link {
+    font-size: 15px;
+    line-height: 1.48;
+  }
+  .controls small {
+    font-size: 13px;
+  }
+  .service strong small {
+    font-size: 14px;
+  }
+  .contacts {
+    gap: 14px;
+  }
+  .contacts .phone {
+    font-size: 18px;
+  }
+  nav a {
+    font-size: 16px;
+  }
+  dialog input,
+  dialog textarea,
+  dialog select {
+    font-size: 16px;
+  }
+  header,
+  .mobile {
+    backdrop-filter: none;
+    background: #0c0914f7;
+  }
+  .scene:after {
+    filter: none;
+    background: radial-gradient(ellipse, #06041099, transparent 70%);
+  }
+}
+@media (max-width: 360px) {
+  .mobile > * {
+    padding: 0 6px;
+  }
+  .service p {
+    max-width: 70%;
+  }
+  .tool {
+    width: 29%;
+    right: 2%;
+  }
+}
 
-.order .link{display:flex;align-items:center;gap:12px;min-height:44px;font-weight:700}.head-actions .primary{min-height:46px}.head-actions .primary i{width:17px}.mobile .secondary{display:flex}.order{justify-content:start}
+dialog h3{margin:0 20px 0 0}.result p{margin:18px 0}.result .phone{color:var(--light)}dialog form{gap:10px}

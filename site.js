@@ -14,6 +14,58 @@ document.onkeydown = (e) => {
   }
 };
 onscroll = () => $("header").classList.toggle("compact", scrollY > 45);
+const dialog = $("dialog");
+const form = dialog.querySelector("form");
+const send = form.querySelector("button");
+const done = dialog.querySelector(".result");
+const result = done.querySelector("h3");
+const note = done.querySelector("p");
+const choices = form.elements.service;
+const error = form.querySelector("output");
+let timer;
+$(".close").onclick = () => dialog.close();
+dialog.onclose = () => {
+  clearTimeout(timer);
+  form.reset();
+  error.textContent = "";
+  send.disabled = false;
+  send.textContent = "Отправить заявку";
+  done.hidden = true;
+  form.hidden = false;
+};
+for (const button of all("[data-call]")) {
+  button.onclick = () => {
+    choices.selectedIndex =
+      button.dataset.call === "" ? 0 : Number(button.dataset.call) + 1;
+    dialog.showModal();
+    dialog.scrollTop = 0;
+  };
+}
+form.onsubmit = (e) => {
+  e.preventDefault();
+  if (send.disabled) return;
+  const phone = form.elements.phone;
+  if (
+    !/^[+\d ()-]+$/.test(phone.value) ||
+    !/^\d{7,15}$/.test(phone.value.replace(/\D/g, ""))
+  ) {
+    error.textContent = "Проверьте номер телефона";
+    phone.focus();
+    return;
+  }
+  error.textContent = "";
+  send.disabled = true;
+  send.textContent = "Проверяем заявку…";
+  timer = setTimeout(() => {
+    if (!dialog.open) return;
+    form.hidden = true;
+    form.reset();
+    done.hidden = false;
+    dialog.scrollTop = 0;
+    result.focus();
+  }, 550);
+};
+
 const watch = new IntersectionObserver((entries) =>
   entries.forEach((e) => {
     if (e.isIntersecting) {
