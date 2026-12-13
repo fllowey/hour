@@ -79,7 +79,7 @@ if (
   
   !(navigator.deviceMemory < 2 && navigator.hardwareConcurrency <= 2)
 )
-  import("./scene.js?v=wrench3")
+  import("./scene.js?v=wrench4")
     .then((m) => {
       m.start($("#view"), c);
       $(".controls").hidden = false;

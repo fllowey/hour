@@ -1280,5 +1280,20 @@ section:nth-child(odd) {
     margin-bottom: 18px;
   }
 }
+.frame-meter {
+  position: absolute;
+  z-index: 2;
+  top: 7%;
+  left: 4%;
+  font:
+    600 13px/1.5 Manrope,
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+  background: #100921ec;
+  color: #ded1ff;
+  border-radius: 9px;
+  padding: 5px 10px;
+  pointer-events: none;
+}
 
 dialog h3{margin:0 20px 0 0}.result p{margin:18px 0}.result .phone{color:var(--light)}dialog form{gap:10px}
