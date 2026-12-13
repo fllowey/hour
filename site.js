@@ -77,9 +77,9 @@ const watch = new IntersectionObserver((entries) =>
 all("article,h2,.work").forEach((e) => watch.observe(e));
 if (
   
-  !(navigator.deviceMemory <= 2 || navigator.hardwareConcurrency <= 2)
+  !(navigator.deviceMemory < 2 && navigator.hardwareConcurrency <= 2)
 )
-  import("./scene.js")
+  import("./scene.js?v=wrench3")
     .then((m) => {
       m.start($("#view"), c);
       $(".controls").hidden = false;
